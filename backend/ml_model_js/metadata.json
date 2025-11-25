@@ -1,0 +1,15 @@
+{
+  "inputMax": [
+    100,
+    4,
+    40,
+    10
+  ],
+  "inputMin": [
+    40,
+    1,
+    5,
+    1
+  ],
+  "description": "Simple Dropout Prediction Model"
+}
